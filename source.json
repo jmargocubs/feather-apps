@@ -9,15 +9,23 @@
   "featuredApps": [],
   "apps": [
     {
-      "name": "Kyro X \u2014 Build 144",
+      "name": "Kyro X \u2014 Build 157",
       "bundleIdentifier": "com.cubbiestream.kyro",
       "developerName": "jmargocubs",
       "subtitle": "Kyro X for iPhone: Silo media, Live TV, Sports, Radio and Podcasts",
       "localizedDescription": "Kyro X is the iPhone streaming client built on Silo. It brings your self-hosted movies and shows together with Live TV and guide, a Sports Hub, internet Radio and Podcasts. Same app and bundle as earlier Kyro builds, so existing installs update in place. This unsigned beta requires your own signing and sideloading setup.",
       "iconURL": "https://jmargocubs.github.io/feather-apps/assets/kyro/icon.png",
       "tintColor": "#4F46E5",
-      "size": 46288908,
+      "size": 47947999,
       "versions": [
+        {
+          "version": "1.0.157",
+          "buildVersion": "157",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/jmargocubs/Kyro/releases/download/kyro-ios-v1.0.157-build157-rc1/Kyro-iOS-v1.0.157-Build157-Unsigned.ipa",
+          "size": 47947999,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.144",
           "buildVersion": "144",
