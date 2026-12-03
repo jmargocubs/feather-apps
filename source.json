@@ -535,6 +535,26 @@
           "minOSVersion": "17.0"
         }
       ]
+    },
+    {
+      "name": "Kyro Labs \u2014 Build 167",
+      "bundleIdentifier": "com.cubbiestream.kyro.labs",
+      "developerName": "jmargocubs",
+      "subtitle": "Experimental iPhone builds of Kyro (separate install)",
+      "localizedDescription": "Opt-in experimental builds for iPhone. Kyro Labs installs separately from Kyro X and does not replace its stable release. Re-sign this unsigned beta with a profile for Labs, not Kyro X.",
+      "iconURL": "https://jmargocubs.github.io/feather-apps/assets/kyro-x-labs/icon.png",
+      "tintColor": "#F59E0B",
+      "size": 49199284,
+      "versions": [
+        {
+          "version": "1.0.167",
+          "buildVersion": "167",
+          "date": "2026-12-03",
+          "downloadURL": "https://github.com/jmargocubs/Kyro/releases/download/kyro-labs-ios-v1.0.167-build167-rc1/Kyro-Labs-iOS-v1.0.167-Build167-Unsigned.ipa",
+          "size": 49199284,
+          "minOSVersion": "18.0"
+        }
+      ]
     }
   ]
 }
