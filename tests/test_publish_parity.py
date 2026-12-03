@@ -12,6 +12,7 @@ import json
 import os
 import pathlib
 import plistlib
+import shutil
 import stat
 import subprocess
 import sys
@@ -26,18 +27,21 @@ from apps import APPS  # noqa: E402
 # (app, version, build, local file name, cloud artifact file name)
 CASES = [
     ("kyro", "1.0.142", "142", "Kyro-iOS-v1.0.142-Build142-Unsigned.ipa", "Kyro-1.0.142-142-ios-unsigned-arm64.ipa"),
+    ("kyro-labs", "1.0.167", "167", "Kyro-Labs-iOS-v1.0.167-Build167-Unsigned.ipa", "Kyro-Labs-Public.ipa"),
     ("kyro-tvos", "1.0.109", "109", "Kyro-tvOS-v1.0.109-Build109-Unsigned.ipa", "Kyro-1.0.109-109-tvos-unsigned-arm64.ipa"),
     ("zepzi", "1.0.0", "20", "Zepzi-1.0.0-20.ipa", "Zepzi-v1.0.0-b20-unsigned.ipa"),
     ("sunnymeadow", "0.3.51", "51", "SunnyMeadow-v0.3.51-b51-beta-unsigned.ipa", "build/SunnyMeadow.ipa"),
 ]
 EXPECTED_ASSET = {
     "kyro": "Kyro-iOS-v1.0.142-Build142-Unsigned.ipa",
+    "kyro-labs": "Kyro-Labs-iOS-v1.0.167-Build167-Unsigned.ipa",
     "kyro-tvos": "Kyro-tvOS-v1.0.109-Build109-Unsigned.ipa",
     "zepzi": "Zepzi-v1.0.0-b20-unsigned.ipa",
     "sunnymeadow": "SunnyMeadow-v0.3.51-b51-beta-unsigned.ipa",
 }
 EXPECTED_TAG = {
     "kyro": "kyro-ios-v1.0.142-build142-rc1",
+    "kyro-labs": "kyro-labs-ios-v1.0.167-build167-rc1",
     "kyro-tvos": "kyro-tvos-v1.0.109-build109-rc1",
     "zepzi": "zepzi-v1.0.0-b20",
     "sunnymeadow": "sunnymeadow-v0.3.51-b51",
@@ -63,6 +67,16 @@ class PublishParityTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.dir = pathlib.Path(self.tmp.name)
+        # Fixed, empty catalogs keep synthetic build numbers independent of
+        # whichever real release is current. The production downgrade guard
+        # remains active and has its own tests.
+        self.publisher_root = self.dir / "publisher"
+        shutil.copytree(ROOT / "scripts", self.publisher_root / "scripts",
+                        ignore=shutil.ignore_patterns("__pycache__"))
+        for name in ("source.json", "tvos-source.json"):
+            catalog = json.loads((ROOT / name).read_text())
+            catalog["apps"] = []
+            (self.publisher_root / name).write_text(json.dumps(catalog))
         # A fake gh that records any call: plan-only runs must never invoke it.
         self.bin = self.dir / "bin"
         self.bin.mkdir()
@@ -77,7 +91,7 @@ class PublishParityTests(unittest.TestCase):
     def plan(self, ipa, app, version, build, *extra):
         env = dict(os.environ, PATH=f"{self.bin}{os.pathsep}{os.environ['PATH']}")
         r = subprocess.run(
-            [sys.executable, str(ROOT / "scripts" / "publish_ipa.py"), str(ipa), "--app", app,
+            [sys.executable, str(self.publisher_root / "scripts" / "publish_ipa.py"), str(ipa), "--app", app,
              "--version", version, "--build", build, "--source-commit", "0123456789abcdef0123456789abcdef01234567",
              "--notes", "Approved test notes", "--release-date", "2026-11-27", *extra],
             capture_output=True, text=True, env=env,

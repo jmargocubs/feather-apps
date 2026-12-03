@@ -24,6 +24,27 @@ LISTING_NAME_SEP = " — Build "
 _LISTING_NAME_RE = re.compile(r"^(?P<base>.+?) — Build (?P<build>\S+)$")
 
 APPS = {
+    "kyro-labs": {
+        "bundle": "com.cubbiestream.kyro.labs",
+        "min_os": "18.0",
+        "display_name": "Kyro Labs",
+        "platform": "ios",
+        "release_repo": "jmargocubs/Kyro",
+        "source_repo": "jmargocubs/Kyro",
+        "tag_template": "kyro-labs-ios-v{version}-build{build}-rc1",
+        "asset_template": "Kyro-Labs-iOS-v{version}-Build{build}-Unsigned.ipa",
+        "version_aligned": True,
+        "source_name": "Kyro Labs",
+        "subtitle": "Experimental iPhone builds of Kyro (separate install)",
+        "localized_description": (
+            "Opt-in experimental builds for iPhone. Kyro Labs installs separately "
+            "from Kyro X and does not replace its stable release. Re-sign this "
+            "unsigned beta with a profile for Labs, not Kyro X."
+        ),
+        "icon_url": "https://jmargocubs.github.io/feather-apps/assets/kyro-x-labs/icon.png",
+        "tint_color": "#F59E0B",
+        "update_tvos_source": False,
+    },
     "kyro": {
         "bundle": "com.cubbiestream.kyro",
         "min_os": "18.0",
@@ -123,30 +144,6 @@ APPS = {
 # one of these bundle IDs. Re-activating one requires an explicit decision and a
 # code change here.
 RETIRED_APPS = {
-    # Kyro Labs: experimental builds of Kyro on its own bundle ID, so it installs beside stable
-    # Kyro and never replaces it. Its tags, listing, versions and builds are tracked separately
-    # (source.json is keyed by bundle ID). Never reuse "kyro"'s bundle, tag template or listing.
-    "kyro-labs": {
-        "bundle": "com.cubbiestream.kyro.labs",
-        "min_os": "18.0",
-        "display_name": "Kyro X Labs",
-        "platform": "ios",
-        "release_repo": "jmargocubs/Kyro",
-        "tag_template": "kyro-labs-ios-v{version}-build{build}-rc1",
-        "source_name": "Kyro X Labs",
-        "subtitle": "Experimental iPhone builds of Kyro (separate install)",
-        "localized_description": (
-            "Kyro X Labs is the experimental iPhone edition of Kyro, used to "
-            "try features such as upstream Silo updates and additional media "
-            "servers before they reach the main Kyro app. It installs "
-            "separately from Kyro, keeps its own data and sign-in, and may be "
-            "less stable. This unsigned beta requires your own signing and "
-            "sideloading setup."
-        ),
-        "icon_url": "https://jmargocubs.github.io/feather-apps/assets/kyro-x-labs/icon.png",
-        "tint_color": "#F59E0B",
-        "update_tvos_source": False,
-    },
     # Kyro Labs Apple TV: experimental tvOS builds on their own bundle ID, beside Kyro Apple TV.
     # Never reuse "kyro-tvos"'s bundle, tag template or listing.
     "kyro-labs-tvos": {
