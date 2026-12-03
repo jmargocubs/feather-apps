@@ -24,6 +24,29 @@ LISTING_NAME_SEP = " — Build "
 _LISTING_NAME_RE = re.compile(r"^(?P<base>.+?) — Build (?P<build>\S+)$")
 
 APPS = {
+    "kyro-rooms": {
+        "bundle": "com.cubbiestream.kyro.rooms",
+        "min_os": "18.0",
+        "display_name": "Kyro X Rooms",
+        "platform": "ios",
+        "release_repo": "jmargocubs/Kyro",
+        "source_repo": "jmargocubs/Kyro",
+        "tag_template": "kyro-rooms-ios-v{version}-build{build}-exp1",
+        "asset_template": "Kyro-X-Rooms-iOS-v{version}-Build{build}-Unsigned.ipa",
+        "version_aligned": False,
+        "source_name": "Kyro X Rooms",
+        "subtitle": "Experimental Build 1 — four-room iPhone layout (separate install)",
+        "localized_description": (
+            "Experimental Kyro X Rooms build for iPhone (Home, Watch, Live, "
+            "Listen + Search). Installs separately from Kyro X with isolated "
+            "storage, keychain, App Group, URL scheme, and background tasks. "
+            "Re-sign this unsigned beta with a profile for "
+            "com.cubbiestream.kyro.rooms."
+        ),
+        "icon_url": "https://jmargocubs.github.io/feather-apps/assets/kyro/icon.png",
+        "tint_color": "#DC2626",
+        "update_tvos_source": False,
+    },
     "kyro-labs": {
         "bundle": "com.cubbiestream.kyro.labs",
         "min_os": "18.0",

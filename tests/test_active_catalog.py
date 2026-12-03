@@ -15,6 +15,7 @@ ACTIVE = {
     "com.cubbiestream.kyro": "Kyro X",
     "com.cubbiestream.kyro.tvos": "Kyro X tvOS",
     "com.cubbiestream.kyro.labs": "Kyro Labs",
+    "com.cubbiestream.kyro.rooms": "Kyro X Rooms",
     "app.flippy.reader": "Zepzi",
     "com.sunnymeadow.app.beta": "Sunny Meadow",
 }
@@ -22,7 +23,7 @@ ACTIVE = {
 
 class ActiveCatalogTests(unittest.TestCase):
     def test_exactly_the_authorized_apps(self):
-        self.assertEqual(set(APP_IDS), {"kyro", "kyro-tvos", "kyro-labs", "zepzi", "sunnymeadow"})
+        self.assertEqual(set(APP_IDS), {"kyro", "kyro-tvos", "kyro-labs", "kyro-rooms", "zepzi", "sunnymeadow"})
         self.assertEqual(set(ACTIVE_BUNDLES), set(ACTIVE))
         for meta in APPS.values():
             self.assertEqual(meta["source_name"], ACTIVE[meta["bundle"]])
@@ -38,7 +39,7 @@ class ActiveCatalogTests(unittest.TestCase):
     def test_committed_catalogs(self):
         src = json.loads((ROOT / "source.json").read_text())
         actual = {a["bundleIdentifier"] for a in src["apps"]}
-        self.assertLessEqual(set(ACTIVE) - {"com.cubbiestream.kyro.labs"}, actual)
+        self.assertLessEqual(set(ACTIVE) - {"com.cubbiestream.kyro.labs", "com.cubbiestream.kyro.rooms"}, actual)
         self.assertLessEqual(actual, set(ACTIVE))
         for app in src["apps"]:
             self.assertTrue(app["name"].startswith(ACTIVE[app["bundleIdentifier"]] + " — Build "))

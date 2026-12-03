@@ -28,6 +28,7 @@ from apps import APPS  # noqa: E402
 CASES = [
     ("kyro", "1.0.142", "142", "Kyro-iOS-v1.0.142-Build142-Unsigned.ipa", "Kyro-1.0.142-142-ios-unsigned-arm64.ipa"),
     ("kyro-labs", "1.0.167", "167", "Kyro-Labs-iOS-v1.0.167-Build167-Unsigned.ipa", "Kyro-Labs-Public.ipa"),
+    ("kyro-rooms", "1.0.166", "1", "Kyro-X-Rooms-iOS-v1.0.166-Build1-Unsigned.ipa", "Kyro-X-Rooms-Experimental-1.ipa"),
     ("kyro-tvos", "1.0.109", "109", "Kyro-tvOS-v1.0.109-Build109-Unsigned.ipa", "Kyro-1.0.109-109-tvos-unsigned-arm64.ipa"),
     ("zepzi", "1.0.0", "20", "Zepzi-1.0.0-20.ipa", "Zepzi-v1.0.0-b20-unsigned.ipa"),
     ("sunnymeadow", "0.3.51", "51", "SunnyMeadow-v0.3.51-b51-beta-unsigned.ipa", "build/SunnyMeadow.ipa"),
@@ -35,6 +36,7 @@ CASES = [
 EXPECTED_ASSET = {
     "kyro": "Kyro-iOS-v1.0.142-Build142-Unsigned.ipa",
     "kyro-labs": "Kyro-Labs-iOS-v1.0.167-Build167-Unsigned.ipa",
+    "kyro-rooms": "Kyro-X-Rooms-iOS-v1.0.166-Build1-Unsigned.ipa",
     "kyro-tvos": "Kyro-tvOS-v1.0.109-Build109-Unsigned.ipa",
     "zepzi": "Zepzi-v1.0.0-b20-unsigned.ipa",
     "sunnymeadow": "SunnyMeadow-v0.3.51-b51-beta-unsigned.ipa",
@@ -42,6 +44,7 @@ EXPECTED_ASSET = {
 EXPECTED_TAG = {
     "kyro": "kyro-ios-v1.0.142-build142-rc1",
     "kyro-labs": "kyro-labs-ios-v1.0.167-build167-rc1",
+    "kyro-rooms": "kyro-rooms-ios-v1.0.166-build1-exp1",
     "kyro-tvos": "kyro-tvos-v1.0.109-build109-rc1",
     "zepzi": "zepzi-v1.0.0-b20",
     "sunnymeadow": "sunnymeadow-v0.3.51-b51",
