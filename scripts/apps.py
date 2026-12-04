@@ -27,21 +27,18 @@ APPS = {
     "kyro-rooms": {
         "bundle": "com.cubbiestream.kyro.rooms",
         "min_os": "18.0",
-        "display_name": "Kyro X Rooms",
+        "display_name": "Kyro X",
         "platform": "ios",
         "release_repo": "jmargocubs/Kyro",
         "source_repo": "jmargocubs/Kyro",
         "tag_template": "kyro-rooms-ios-v{version}-build{build}-exp4",
         "asset_template": "Kyro-X-Rooms-iOS-v{version}-Build{build}-Unsigned.ipa",
         "version_aligned": False,
-        "source_name": "Kyro X Rooms",
-        "subtitle": "Experimental Build 3 — regression fixes for Home, Sports, details, backup",
+        "source_name": "Kyro X",
+        "subtitle": "Kyro X for iPhone",
         "localized_description": (
-            "Experimental Kyro X Rooms build for iPhone (Home, Watch, Live, "
-            "Listen + Search). Installs separately from Kyro X with isolated "
-            "storage, keychain, App Group, URL scheme, and background tasks. "
-            "Re-sign this unsigned beta with a profile for "
-            "com.cubbiestream.kyro.rooms."
+            "Kyro X for iPhone. Keeps the existing Rooms installation identity. "
+            "Re-sign this unsigned build before installing."
         ),
         "icon_url": "https://jmargocubs.github.io/feather-apps/assets/kyro/icon.png",
         "tint_color": "#DC2626",

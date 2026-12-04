@@ -22,7 +22,7 @@ ACTIVE = {
     "com.cubbiestream.kyro": "Kyro X",
     "com.cubbiestream.kyro.tvos": "Kyro X tvOS",
     "com.cubbiestream.kyro.labs": "Kyro Labs",
-    "com.cubbiestream.kyro.rooms": "Kyro X Rooms",
+    "com.cubbiestream.kyro.rooms": "Kyro X",
     "com.cubbiestream.kyro.tvos.rooms": "Kyro X Rooms TV",
     "com.cubbiestream.kyro.tvos.marquee": "Kyro X TV — Marquee",
     "app.flippy.reader": "Zepzi",
