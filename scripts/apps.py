@@ -31,7 +31,7 @@ APPS = {
         "platform": "ios",
         "release_repo": "jmargocubs/Kyro",
         "source_repo": "jmargocubs/Kyro",
-        "tag_template": "kyro-rooms-ios-v{version}-build{build}-exp3",
+        "tag_template": "kyro-rooms-ios-v{version}-build{build}-exp4",
         "asset_template": "Kyro-X-Rooms-iOS-v{version}-Build{build}-Unsigned.ipa",
         "version_aligned": False,
         "source_name": "Kyro X Rooms",
