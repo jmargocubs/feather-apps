@@ -91,6 +91,24 @@ APPS = {
         "tint_color": "#4F46E5",
         "update_tvos_source": False,
     },
+    "kyro-marquee-tv": {
+        "bundle": "com.cubbiestream.kyro.tvos.marquee",
+        "min_os": "26.0",
+        "display_name": "Kyro X Marquee TV",
+        "platform": "tvos",
+        "release_repo": "jmargocubs/Kyro",
+        "tag_template": "kyro-tvos-marquee-v{version}-build{build}",
+        "asset_template": "Kyro-X-Marquee-TV-{version}-{build}-unsigned-arm64.ipa",
+        "source_repo": "jmargocubs/Kyro",
+        "version_aligned": False,
+        "source_name": "Kyro X TV — Marquee",
+        "listing_template": "Kyro X TV — Marquee Experimental {build}",
+        "subtitle": "Experimental Apple TV redesign (separate install)",
+        "localized_description": "Unsigned experimental Kyro X Marquee app for Apple TV.",
+        "icon_url": "https://jmargocubs.github.io/feather-apps/assets/kyro/icon.png",
+        "tint_color": "#DC2626",
+        "update_tvos_source": True,
+    },
     "kyro-rooms-tv": {
         "bundle": "com.cubbiestream.kyro.tvos.rooms",
         "min_os": "26.0",
@@ -102,6 +120,7 @@ APPS = {
         "source_repo": "jmargocubs/Kyro",
         "version_aligned": False,
         "source_name": "Kyro X Rooms TV",
+        "listing_template": "Kyro X Rooms TV — Experimental {build}",
         "subtitle": "Experimental Apple TV layout (separate install)",
         "localized_description": "Unsigned experimental Kyro X Rooms app for Apple TV.",
         "icon_url": "https://jmargocubs.github.io/feather-apps/assets/kyro/icon.png",
@@ -275,15 +294,29 @@ def base_name_for(app: str) -> str:
 
 
 def catalog_listing_name(app: str, build: str | int) -> str:
-    """Repository listing title: 'App Name — Build N'."""
+    """Repository listing title for an app and build number."""
+    template = APPS[app].get("listing_template")
+    if template:
+        return template.format(build=str(build))
     return f"{base_name_for(app)}{LISTING_NAME_SEP}{build}"
 
 
 def parse_catalog_listing_name(name: str) -> tuple[str, str] | None:
-    match = _LISTING_NAME_RE.match(str(name or ""))
-    if not match:
-        return None
-    return match.group("base"), match.group("build")
+    text = str(name or "")
+    match = _LISTING_NAME_RE.match(text)
+    if match:
+        return match.group("base"), match.group("build")
+    for meta in APPS.values():
+        template = meta.get("listing_template")
+        if not template or "{build}" not in template:
+            continue
+        prefix, _, suffix = template.partition("{build}")
+        if text.startswith(prefix) and text.endswith(suffix):
+            end = len(text) - len(suffix) if suffix else len(text)
+            build = text[len(prefix):end]
+            if build:
+                return meta["source_name"], build
+    return None
 
 
 def current_listing_name(app: str, versions: list[dict], fallback_build: str | int) -> str:

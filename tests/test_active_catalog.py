@@ -9,21 +9,49 @@ import unittest
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from apps import ACTIVE_BUNDLES, APP_IDS, APPS, RETIRED_APPS, RETIRED_BUNDLES  # noqa: E402
+from apps import (  # noqa: E402
+    ACTIVE_BUNDLES,
+    APP_IDS,
+    APPS,
+    RETIRED_APPS,
+    RETIRED_BUNDLES,
+    catalog_listing_name,
+)
 
 ACTIVE = {
     "com.cubbiestream.kyro": "Kyro X",
     "com.cubbiestream.kyro.tvos": "Kyro X tvOS",
     "com.cubbiestream.kyro.labs": "Kyro Labs",
     "com.cubbiestream.kyro.rooms": "Kyro X Rooms",
+    "com.cubbiestream.kyro.tvos.rooms": "Kyro X Rooms TV",
+    "com.cubbiestream.kyro.tvos.marquee": "Kyro X TV — Marquee",
     "app.flippy.reader": "Zepzi",
     "com.sunnymeadow.app.beta": "Sunny Meadow",
+}
+# Optional listings may be absent until their first verified publish/sync.
+OPTIONAL_CATALOG = {
+    "com.cubbiestream.kyro.labs",
+    "com.cubbiestream.kyro.rooms",
+    "com.cubbiestream.kyro.tvos.rooms",
+    "com.cubbiestream.kyro.tvos.marquee",
 }
 
 
 class ActiveCatalogTests(unittest.TestCase):
     def test_exactly_the_authorized_apps(self):
-        self.assertEqual(set(APP_IDS), {"kyro", "kyro-tvos", "kyro-labs", "kyro-rooms", "zepzi", "sunnymeadow"})
+        self.assertEqual(
+            set(APP_IDS),
+            {
+                "kyro",
+                "kyro-tvos",
+                "kyro-labs",
+                "kyro-rooms",
+                "kyro-rooms-tv",
+                "kyro-marquee-tv",
+                "zepzi",
+                "sunnymeadow",
+            },
+        )
         self.assertEqual(set(ACTIVE_BUNDLES), set(ACTIVE))
         for meta in APPS.values():
             self.assertEqual(meta["source_name"], ACTIVE[meta["bundle"]])
@@ -39,13 +67,17 @@ class ActiveCatalogTests(unittest.TestCase):
     def test_committed_catalogs(self):
         src = json.loads((ROOT / "source.json").read_text())
         actual = {a["bundleIdentifier"] for a in src["apps"]}
-        self.assertLessEqual(set(ACTIVE) - {"com.cubbiestream.kyro.labs", "com.cubbiestream.kyro.rooms"}, actual)
+        self.assertLessEqual(set(ACTIVE) - OPTIONAL_CATALOG, actual)
         self.assertLessEqual(actual, set(ACTIVE))
+        by_bundle = {meta["bundle"]: app_id for app_id, meta in APPS.items()}
         for app in src["apps"]:
-            self.assertTrue(app["name"].startswith(ACTIVE[app["bundleIdentifier"]] + " — Build "))
-            self.assertEqual(app["name"].rsplit(" ", 1)[1], str(app["versions"][0]["buildVersion"]))
+            app_id = by_bundle[app["bundleIdentifier"]]
+            expected = catalog_listing_name(app_id, app["versions"][0]["buildVersion"])
+            self.assertEqual(app["name"], expected)
         tv = json.loads((ROOT / "tvos-source.json").read_text())
-        self.assertEqual([a["bundleIdentifier"] for a in tv["apps"]], ["com.cubbiestream.kyro.tvos"])
+        tv_bundles = [a["bundleIdentifier"] for a in tv["apps"]]
+        self.assertIn("com.cubbiestream.kyro.tvos", tv_bundles)
+        self.assertTrue(set(tv_bundles) <= ACTIVE_BUNDLES)
 
     def test_labs_publication_preserves_non_labs_entries(self):
         src = json.loads((ROOT / "source.json").read_text())

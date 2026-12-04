@@ -33,7 +33,10 @@ class CatalogListingNameTests(unittest.TestCase):
     def test_listing_name_format_for_all_apps(self):
         for app_id, meta in APPS.items():
             name = catalog_listing_name(app_id, 42)
-            self.assertEqual(name, f"{meta['source_name']} — Build 42")
+            if "listing_template" in meta:
+                self.assertEqual(name, meta["listing_template"].format(build="42"))
+            else:
+                self.assertEqual(name, f"{meta['source_name']} — Build 42")
             parsed = parse_catalog_listing_name(name)
             self.assertEqual(parsed, (meta["source_name"], "42"))
 
