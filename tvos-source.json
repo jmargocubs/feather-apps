@@ -171,6 +171,27 @@
           "minOSVersion": "26.0"
         }
       ]
+    },
+    {
+      "bundleIdentifier": "com.cubbiestream.kyro.tvos.rooms",
+      "developerName": "jmargocubs",
+      "subtitle": "Experimental Apple TV layout (separate install)",
+      "localizedDescription": "Unsigned experimental Kyro X Rooms app for Apple TV.",
+      "iconURL": "https://jmargocubs.github.io/feather-apps/assets/kyro/icon.png",
+      "tintColor": "#DC2626",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/jmargocubs/Kyro/releases/download/kyro-tvos-rooms-v1.0.0-build1/Kyro-X-Rooms-TV-1.0.0-1-unsigned-arm64.ipa",
+          "size": 31509154,
+          "minOSVersion": "26.0",
+          "sha256": "65fc41dbc2f3dc82581e92d4b6528400b837ca9325eca562966debbafe4ddabb"
+        }
+      ],
+      "name": "Kyro X Rooms TV \u2014 Experimental 1",
+      "size": 31509154
     }
   ]
 }
