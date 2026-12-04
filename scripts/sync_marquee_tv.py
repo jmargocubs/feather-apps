@@ -6,7 +6,7 @@ import sys
 import tempfile
 from pathlib import Path
 
-from apps import APPS, assert_catalog_allowed
+from apps import APPS, assert_catalog_allowed, catalog_listing_name
 
 META = APPS["kyro-marquee-tv"]
 BUNDLE = META["bundle"]
@@ -69,7 +69,7 @@ def update(data, version):
         raise ValueError("Refusing to overwrite a different Marquee TV build")
     if not same_build:
         rows.insert(0, version)
-    app.update(name=f"Kyro X TV — Marquee Experimental {build}", size=version["size"])
+    app.update(name=catalog_listing_name("kyro-marquee-tv", build), size=version["size"])
 
 
 def main():
@@ -88,7 +88,7 @@ def main():
     build = match[2]
     if all(any(app["bundleIdentifier"] == BUNDLE and app["versions"]
                and app["versions"][0]["buildVersion"] == build
-               and app["name"] == f"Kyro X TV — Marquee Experimental {build}"
+               and app["name"] == catalog_listing_name("kyro-marquee-tv", build)
                for app in data["apps"]) for data in catalogs):
         return
     with tempfile.TemporaryDirectory(prefix="marquee-tv-") as directory:
