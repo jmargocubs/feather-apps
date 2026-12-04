@@ -565,15 +565,23 @@
       ]
     },
     {
-      "name": "Kyro X Rooms \u2014 Build 2",
+      "name": "Kyro X Rooms \u2014 Build 3",
       "bundleIdentifier": "com.cubbiestream.kyro.rooms",
       "developerName": "jmargocubs",
-      "subtitle": "Experimental Build 1 \u2014 four-room iPhone layout (separate install)",
+      "subtitle": "Experimental Build 3 \u2014 regression fixes for Home, Sports, details, backup",
       "localizedDescription": "Experimental Kyro X Rooms build for iPhone (Home, Watch, Live, Listen + Search). Installs separately from Kyro X with isolated storage, keychain, App Group, URL scheme, and background tasks. Re-sign this unsigned beta with a profile for com.cubbiestream.kyro.rooms.",
       "iconURL": "https://jmargocubs.github.io/feather-apps/assets/kyro/icon.png",
       "tintColor": "#DC2626",
-      "size": 49657621,
+      "size": 49663730,
       "versions": [
+        {
+          "version": "1.0.166",
+          "buildVersion": "3",
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/jmargocubs/Kyro/releases/download/kyro-rooms-ios-v1.0.166-build3-exp3/Kyro-X-Rooms-iOS-v1.0.166-Build3-Unsigned.ipa",
+          "size": 49663730,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.166",
           "buildVersion": "2",

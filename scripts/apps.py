@@ -31,11 +31,11 @@ APPS = {
         "platform": "ios",
         "release_repo": "jmargocubs/Kyro",
         "source_repo": "jmargocubs/Kyro",
-        "tag_template": "kyro-rooms-ios-v{version}-build{build}-exp1",
+        "tag_template": "kyro-rooms-ios-v{version}-build{build}-exp3",
         "asset_template": "Kyro-X-Rooms-iOS-v{version}-Build{build}-Unsigned.ipa",
         "version_aligned": False,
         "source_name": "Kyro X Rooms",
-        "subtitle": "Experimental Build 1 — four-room iPhone layout (separate install)",
+        "subtitle": "Experimental Build 3 — regression fixes for Home, Sports, details, backup",
         "localized_description": (
             "Experimental Kyro X Rooms build for iPhone (Home, Watch, Live, "
             "Listen + Search). Installs separately from Kyro X with isolated "
