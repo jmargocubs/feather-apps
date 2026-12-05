@@ -61,15 +61,23 @@
       ]
     },
     {
-      "name": "Kyro X \u2014 Build 166",
+      "name": "Kyro X Legacy Migration \u2014 Build 167",
       "bundleIdentifier": "com.cubbiestream.kyro",
       "developerName": "jmargocubs",
-      "subtitle": "Kyro X for iPhone: Silo media, Live TV, Sports, Radio and Podcasts",
-      "localizedDescription": "Kyro X is the iPhone streaming client built on Silo. It brings your self-hosted movies and shows together with Live TV and guide, a Sports Hub, internet Radio and Podcasts. Same app and bundle as earlier Kyro builds, so existing installs update in place. This unsigned beta requires your own signing and sideloading setup.",
+      "subtitle": "Export an encrypted backup from your legacy Kyro X installation",
+      "localizedDescription": "Updates the legacy Kyro X installation in place so you can export an encrypted backup and import it into the separate Kyro X app. Re-sign this unsigned build before installing.",
       "iconURL": "https://jmargocubs.github.io/feather-apps/assets/kyro/icon.png",
       "tintColor": "#4F46E5",
-      "size": 49274836,
+      "size": 49263075,
       "versions": [
+        {
+          "version": "1.0.167",
+          "buildVersion": "167",
+          "date": "2026-12-05",
+          "downloadURL": "https://github.com/jmargocubs/feather-apps/releases/download/kyro-ios-v1.0.167-build167-rc1/Kyro-iOS-v1.0.167-Build167-Unsigned.ipa",
+          "size": 49263075,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.166",
           "buildVersion": "166",

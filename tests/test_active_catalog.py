@@ -19,7 +19,7 @@ from apps import (  # noqa: E402
 )
 
 ACTIVE = {
-    "com.cubbiestream.kyro": "Kyro X",
+    "com.cubbiestream.kyro": "Kyro X Legacy Migration",
     "com.cubbiestream.kyro.tvos": "Kyro X tvOS",
     "com.cubbiestream.kyro.labs": "Kyro Labs",
     "com.cubbiestream.kyro.rooms": "Kyro X",
