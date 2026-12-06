@@ -1,0 +1,16 @@
+{
+  "artifactType": "unsigned iOS IPA",
+  "sourceVisibility": "private; source not included",
+  "sourceCommit": "4e5e61916d811307b672b40fe3a11fdadc0378a7",
+  "sourceTree": "0e7a6d390a8e41ca0e047ff1361f357c0d2d12ab",
+  "configuration": "Release",
+  "architecture": "arm64",
+  "bundleIdentifier": "com.cubbiestream.kyro.rooms",
+  "version": "1.0.166",
+  "build": 10,
+  "minimumOS": "18.0",
+  "signed": false,
+  "ipa": "Kyro-X-iOS-v1.0.166-Build10-Unsigned.ipa",
+  "sha256": "4244a387b828d07a0211ea8d119458fd4c9d781128cf26ade225ab5cdb1a80b8",
+  "bytes": 49976155
+}
