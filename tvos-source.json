@@ -203,6 +203,15 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "8",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/jmargocubs/Kyro/releases/download/kyro-tvos-marquee-v1.0.0-build8/Kyro-X-Marquee-TV-1.0.0-8-unsigned-arm64.ipa",
+          "size": 23281176,
+          "minOSVersion": "26.0",
+          "sha256": "efe35d911cc2dd069ecb1967884952bedec15bd7a9974e0198d5d718cb74f0d9"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "7",
           "date": "2026-12-07",
           "downloadURL": "https://github.com/jmargocubs/Kyro/releases/download/kyro-tvos-marquee-v1.0.0-build7/Kyro-X-Marquee-TV-1.0.0-7-unsigned-arm64.ipa",
@@ -265,8 +274,8 @@
           "sha256": "2f0f096d8457df06f010f80d60dfb93909dbe2bf71a290f27ce15cdae9ec2922"
         }
       ],
-      "name": "Kyro X TV \u2014 Marquee Experimental 7",
-      "size": 23245131
+      "name": "Kyro X TV \u2014 Marquee Experimental 8",
+      "size": 23281176
     }
   ]
 }
