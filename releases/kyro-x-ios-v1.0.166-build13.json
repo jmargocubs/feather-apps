@@ -1,0 +1,20 @@
+{
+  "artifactType": "unsigned iOS IPA",
+  "sourceVisibility": "private; source not included",
+  "sourceBranch": "kyro/ios",
+  "sourceCommit": "50c4f5aaa4be27350c96ea21155dec05951e9f00",
+  "sourceTree": "c2aca281f57cdf65fbf66d9a1c39ccf5db37d327",
+  "developmentCheckpoint": "kyro-ios-v1.0.166-build13-dev",
+  "aetherEngineCommit": "f470d8dc610537929c83ef31877287e9d2ad9d28",
+  "aetherEnginePatchedTree": "c5190561f76ee38f8759dbcb34f88ec1793f1575",
+  "configuration": "Release",
+  "architecture": "arm64",
+  "bundleIdentifier": "com.cubbiestream.kyro.rooms",
+  "version": "1.0.166",
+  "build": 13,
+  "minimumOS": "18.0",
+  "signed": false,
+  "ipa": "Kyro-X-iOS-v1.0.166-Build13-Unsigned.ipa",
+  "sha256": "76620a23208134fb95473b7666393b822a5ce3feac9acb35edaa09be28110916",
+  "bytes": 50029212
+}
