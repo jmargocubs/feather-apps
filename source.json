@@ -1,7 +1,7 @@
 {
   "name": "jmargocubs Apps",
   "subtitle": "Kyro X (iPhone and Apple TV), Zepzi and Sunny Meadow beta builds",
-  "description": "App source for Kyro X, Kyro X tvOS, Zepzi and Sunny Meadow. Beta IPAs are unsigned and hosted on GitHub Releases; use any signing or sideloading app that reads the standard source.json format. Listings show App Name — Build N; the installed app name comes from each IPA and is not changed by this catalog.",
+  "description": "App source for Kyro X, Kyro X tvOS, Zepzi and Sunny Meadow. Beta IPAs are unsigned and hosted on GitHub Releases; use any signing or sideloading app that reads the standard source.json format. Listings show App Name \u2014 Build N; the installed app name comes from each IPA and is not changed by this catalog.",
   "iconURL": "https://jmargocubs.github.io/feather-apps/assets/kyro/icon.png",
   "headerURL": null,
   "website": "https://jmargocubs.github.io/feather-apps/",
@@ -9,7 +9,7 @@
   "featuredApps": [],
   "apps": [
     {
-      "name": "Kyro X — Build 13",
+      "name": "Kyro X \u2014 Build 13",
       "bundleIdentifier": "com.cubbiestream.kyro.rooms",
       "developerName": "jmargocubs",
       "subtitle": "Kyro X for iPhone",
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "name": "Kyro X Legacy Migration — Build 167",
+      "name": "Kyro X Legacy Migration \u2014 Build 167",
       "bundleIdentifier": "com.cubbiestream.kyro",
       "developerName": "jmargocubs",
       "subtitle": "Export an encrypted backup from your legacy Kyro X installation",
@@ -361,7 +361,7 @@
       ]
     },
     {
-      "name": "Kyro X tvOS — Build 104",
+      "name": "Kyro X tvOS \u2014 Build 104",
       "bundleIdentifier": "com.cubbiestream.kyro.tvos",
       "developerName": "jmargocubs",
       "subtitle": "Kyro X for Apple TV: Live TV, guide and Sports",
@@ -517,7 +517,7 @@
       ]
     },
     {
-      "name": "Zepzi — Build 1",
+      "name": "Zepzi \u2014 Build 1",
       "bundleIdentifier": "app.flippy.reader",
       "developerName": "jmargocubs",
       "subtitle": "Comic reader for Komga",
@@ -537,7 +537,7 @@
       ]
     },
     {
-      "name": "Sunny Meadow — Build 50",
+      "name": "Sunny Meadow \u2014 Build 50",
       "bundleIdentifier": "com.sunnymeadow.app.beta",
       "developerName": "jmargocubs",
       "subtitle": "Private recovery and mood journaling",
@@ -645,7 +645,7 @@
       ]
     },
     {
-      "name": "Kyro Labs — Build 167",
+      "name": "Kyro Labs \u2014 Build 167",
       "bundleIdentifier": "com.cubbiestream.kyro.labs",
       "developerName": "jmargocubs",
       "subtitle": "Experimental iPhone builds of Kyro (separate install)",
@@ -682,7 +682,7 @@
           "sha256": "65fc41dbc2f3dc82581e92d4b6528400b837ca9325eca562966debbafe4ddabb"
         }
       ],
-      "name": "Kyro X Rooms TV — Experimental 1",
+      "name": "Kyro X Rooms TV \u2014 Experimental 1",
       "size": 31509154
     },
     {
@@ -693,6 +693,15 @@
       "iconURL": "https://jmargocubs.github.io/feather-apps/assets/kyro/icon.png",
       "tintColor": "#DC2626",
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "9",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/jmargocubs/Kyro/releases/download/kyro-tvos-marquee-v1.0.0-build9/Kyro-X-Marquee-TV-1.0.0-9-unsigned-arm64.ipa",
+          "size": 23287652,
+          "minOSVersion": "26.0",
+          "sha256": "a497e62463e1a9936a2a511ddd009b8734571239c923c8575f54fc810dbcef9e"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "8",
@@ -766,8 +775,8 @@
           "sha256": "2f0f096d8457df06f010f80d60dfb93909dbe2bf71a290f27ce15cdae9ec2922"
         }
       ],
-      "name": "Kyro X TV — Marquee Experimental 8",
-      "size": 23281176
+      "name": "Kyro X TV \u2014 Marquee Experimental 9",
+      "size": 23287652
     }
   ]
 }
