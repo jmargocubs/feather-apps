@@ -8,7 +8,8 @@ import re
 import sys
 
 # Hosting:
-# - Kyro X iOS / tvOS IPAs live on jmargocubs/Kyro releases.
+# - Kyro X iOS (Rooms) IPAs live on jmargocubs/feather-apps releases.
+# - Legacy Kyro and tvOS IPAs live on jmargocubs/Kyro releases.
 # - Zepzi / Sunny Meadow IPAs live on jmargocubs/feather-apps releases.
 # Catalog metadata always lives in jmargocubs/feather-apps source.json
 # (AltStore-compatible source for compatible source clients).
@@ -29,10 +30,10 @@ APPS = {
         "min_os": "18.0",
         "display_name": "Kyro X",
         "platform": "ios",
-        "release_repo": "jmargocubs/Kyro",
+        "release_repo": "jmargocubs/feather-apps",
         "source_repo": "jmargocubs/Kyro",
-        "tag_template": "kyro-rooms-ios-v{version}-build{build}-exp4",
-        "asset_template": "Kyro-X-Rooms-iOS-v{version}-Build{build}-Unsigned.ipa",
+        "tag_template": "kyro-x-ios-v{version}-build{build}",
+        "asset_template": "Kyro-X-iOS-v{version}-Build{build}-Unsigned.ipa",
         "version_aligned": False,
         "source_name": "Kyro X",
         "subtitle": "Kyro X for iPhone",
