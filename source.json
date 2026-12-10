@@ -9,15 +9,23 @@
   "featuredApps": [],
   "apps": [
     {
-      "name": "Kyro X \u2014 Build 19",
+      "name": "Kyro X \u2014 Build 20",
       "bundleIdentifier": "com.cubbiestream.kyro.rooms",
       "developerName": "jmargocubs",
       "subtitle": "Kyro X for iPhone",
       "localizedDescription": "Kyro X for iPhone. Keeps the existing Rooms installation identity. Re-sign this unsigned build before installing.",
       "iconURL": "https://jmargocubs.github.io/feather-apps/assets/kyro/icon.png",
       "tintColor": "#DC2626",
-      "size": 61647983,
+      "size": 61795899,
       "versions": [
+        {
+          "version": "1.0.166",
+          "buildVersion": "20",
+          "date": "2026-12-10",
+          "downloadURL": "https://github.com/jmargocubs/feather-apps/releases/download/kyro-x-ios-v1.0.166-build20/Kyro-X-iOS-v1.0.166-Build20-Unsigned.ipa",
+          "size": 61795899,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "1.0.166",
           "buildVersion": "19",
