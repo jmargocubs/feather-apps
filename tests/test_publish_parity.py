@@ -44,7 +44,7 @@ EXPECTED_ASSET = {
 EXPECTED_TAG = {
     "kyro": "kyro-ios-v1.0.142-build142-rc1",
     "kyro-labs": "kyro-labs-ios-v1.0.167-build167-rc1",
-    "kyro-rooms": "kyro-rooms-ios-v1.0.166-build1-exp4",
+    "kyro-rooms": "kyro-x-ios-v1.0.166-build1",
     "kyro-tvos": "kyro-tvos-v1.0.109-build109-rc1",
     "zepzi": "zepzi-v1.0.0-b20",
     "sunnymeadow": "sunnymeadow-v0.3.51-b51",
