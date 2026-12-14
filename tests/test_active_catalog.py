@@ -27,6 +27,7 @@ ACTIVE = {
     "com.cubbiestream.kyro.tvos.marquee": "Kyro X TV — Marquee",
     "app.flippy.reader": "Zepzi",
     "com.sunnymeadow.app.beta": "Sunny Meadow",
+    "app.infraforge": "InfraForge",
 }
 # Optional listings may be absent until their first verified publish/sync.
 OPTIONAL_CATALOG = {
@@ -34,6 +35,7 @@ OPTIONAL_CATALOG = {
     "com.cubbiestream.kyro.rooms",
     "com.cubbiestream.kyro.tvos.rooms",
     "com.cubbiestream.kyro.tvos.marquee",
+    "app.infraforge",
 }
 
 
@@ -50,6 +52,7 @@ class ActiveCatalogTests(unittest.TestCase):
                 "kyro-marquee-tv",
                 "zepzi",
                 "sunnymeadow",
+                "infraforge",
             },
         )
         self.assertEqual(set(ACTIVE_BUNDLES), set(ACTIVE))
