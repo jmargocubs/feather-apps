@@ -12,6 +12,11 @@ unsigned beta IPAs. Use any signing or sideloading app that reads the standard
 These URLs are permanent. The repository name is kept so existing sources keep
 working; nobody needs to re-add the source.
 
+The current public landing page is <https://jmargocubs.github.io/jmars-apps/>.
+This repository remains the compatibility origin for the feeds, release
+assets, icons, and existing publishing workflows; only the root landing page
+redirects to the new site.
+
 ## Listings
 
 Exactly four active listings (consolidated 2026-11-27):
