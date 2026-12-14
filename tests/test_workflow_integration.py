@@ -156,6 +156,15 @@ class WorkflowIntegrationTests(unittest.TestCase):
         self.assertNotIn("visible-version", workflow)
         self.assertIn("uses: ./.github/workflows/deploy-pages.yml", workflow)
 
+    def test_legacy_ios_identities_are_not_publishable(self):
+        workflow = (ROOT / ".github" / "workflows" / "publish-beta.yml").read_text()
+        self.assertIn("options: [kyro-tvos, zepzi, sunnymeadow]", workflow)
+        for app in ("kyro", "kyro-labs"):
+            result = self.run_script("publish_ipa.py", "not-an-ipa", "--app", app, "--version",
+                                     "1.0.166", "--build", "27", "--approved")
+            self.assertEqual(result.returncode, 3)
+            self.assertIn("Historical iOS identity", result.stderr)
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

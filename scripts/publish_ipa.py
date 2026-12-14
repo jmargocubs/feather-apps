@@ -466,6 +466,11 @@ def main() -> int:
     parser.add_argument("--skip-git", action="store_true", help="update local catalog only")
     args = parser.parse_args()
 
+    if args.approved and not args.dry_run and args.app in {"kyro", "kyro-labs"}:
+        print("Historical iOS identity; new publication is disabled. Use kyro-rooms for Kyro X iOS.",
+              file=sys.stderr)
+        return NOT_APPROVED_EXIT
+
     ipa = args.ipa.expanduser().resolve()
     if not ipa.is_file():
         print(f"IPA not found: {ipa}", file=sys.stderr)

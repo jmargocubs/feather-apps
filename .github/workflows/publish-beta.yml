@@ -10,10 +10,10 @@ on:
         type: choice
         options: [stage, validate, publish]
       app:
-        description: "kyro (Kyro X iOS), kyro-tvos (Kyro X tvOS), zepzi, or sunnymeadow"
+        description: "kyro-tvos (Kyro X tvOS), zepzi, or sunnymeadow; Rooms uses the local release process"
         required: true
         type: choice
-        options: [kyro, kyro-tvos, zepzi, sunnymeadow]
+        options: [kyro-tvos, zepzi, sunnymeadow]
       version: { description: "app version (validate/publish)", required: false }
       build: { description: "app build (validate/publish)", required: false }
       release_notes: { description: "release notes (publish)", required: false }
@@ -53,7 +53,7 @@ jobs:
           LOCATOR: ${{ inputs.staging_locator }}
         run: |
           set -euo pipefail
-          [[ "$APP" =~ ^(kyro|kyro-tvos|zepzi|sunnymeadow)$ ]]
+          [[ "$APP" =~ ^(kyro-tvos|zepzi|sunnymeadow)$ ]]
           [[ "$ARTIFACT_NAME" =~ ^[a-z0-9][a-z0-9._-]{0,127}$ ]]
           [[ "$SHA" =~ ^[0-9a-f]{64}$ ]]
           [[ "$SIZE" =~ ^[0-9]+$ ]]
@@ -140,7 +140,7 @@ jobs:
           APPROVED: ${{ inputs.publish_approved }}
         run: |
           set -euo pipefail
-          [[ "$APP" =~ ^(kyro|kyro-tvos|zepzi|sunnymeadow)$ ]]
+          [[ "$APP" =~ ^(kyro-tvos|zepzi|sunnymeadow)$ ]]
           [[ "$VERSION" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?$ ]]
           [[ "$BUILD" =~ ^[0-9]+$ ]]
           [[ "$RUN_ID" =~ ^[0-9]+$ ]]
@@ -260,7 +260,7 @@ jobs:
         run: |
           set -euo pipefail
           case "$APP" in
-            kyro|kyro-tvos) export GH_TOKEN="${KYRO_TOKEN:-}" ;;
+            kyro-tvos) export GH_TOKEN="${KYRO_TOKEN:-}" ;;
             *) export GH_TOKEN="$REPO_TOKEN" ;;
           esac
           if [[ -z "${GH_TOKEN:-}" ]]; then
