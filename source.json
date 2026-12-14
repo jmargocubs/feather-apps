@@ -1,7 +1,7 @@
 {
   "name": "jmargocubs Apps",
-  "subtitle": "Kyro X (iPhone and Apple TV), Zepzi and Sunny Meadow beta builds",
-  "description": "App source for Kyro X, Kyro X tvOS, Zepzi and Sunny Meadow. Beta IPAs are unsigned and hosted on GitHub Releases; use any signing or sideloading app that reads the standard source.json format. Listings show App Name \u2014 Build N; the installed app name comes from each IPA and is not changed by this catalog.",
+  "subtitle": "Beta builds for Kyro X, Zepzi, Sunny Meadow and InfraForge",
+  "description": "App source for Kyro X, Zepzi, Sunny Meadow and InfraForge. Beta IPAs are unsigned and hosted on GitHub Releases; use any signing or sideloading app that reads the standard source.json format. Listings show App Name \u2014 Build N; the installed app name comes from each IPA and is not changed by this catalog.",
   "iconURL": "https://jmargocubs.github.io/feather-apps/assets/kyro/icon.png",
   "headerURL": null,
   "website": "https://jmargocubs.github.io/feather-apps/",
@@ -891,6 +891,26 @@
       ],
       "name": "Kyro X TV \u2014 Marquee Experimental 18",
       "size": 30540680
+    },
+    {
+      "name": "InfraForge \u2014 Build 36",
+      "bundleIdentifier": "app.infraforge",
+      "developerName": "jmargocubs",
+      "subtitle": "Read-only homelab infrastructure monitoring",
+      "localizedDescription": "InfraForge is a native iPhone and iPad dashboard for monitoring homelab hosts, storage, networking, containers and services. This unsigned beta requires your own signing setup before install.",
+      "iconURL": "https://jmargocubs.github.io/feather-apps/assets/infraforge/icon.png",
+      "tintColor": "#22C55E",
+      "size": 7456651,
+      "versions": [
+        {
+          "version": "0.2.0",
+          "buildVersion": "36",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/jmargocubs/feather-apps/releases/download/infraforge-v0.2.0-b36/InfraForge-v0.2.0-b36-unsigned.ipa",
+          "size": 7456651,
+          "minOSVersion": "26.0"
+        }
+      ]
     }
   ]
 }

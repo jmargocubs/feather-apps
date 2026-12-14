@@ -17,6 +17,7 @@ tag, title, notes, IPA asset name, download URL, catalog entry and the
 | `kyro-tvos` | Kyro X tvOS — Build N | same, `--app kyro-tvos` | same, platform `tvos`, ref `kyro/tvos-recovered` |
 | `zepzi` | Zepzi — Build N | build, then `publish_ipa.py --app zepzi --approved` | flippy → *Build Unsigned iOS Beta IPA* (manual) on `main` with **publish_approved ✓** |
 | `sunnymeadow` | Sunny Meadow — Build N | build, then `publish_ipa.py --app sunnymeadow --approved` | sunnyhill → *Build Unsigned iOS Beta IPA* (manual) on `main` or the active development branch with **publish_approved ✓** |
+| `infraforge` | InfraForge — Build N | build the unsigned iOS IPA, then `publish_ipa.py --app infraforge --version <version> --build <build> --approved` | Local publishing only; publish only a specifically approved release |
 
 An already-built IPA can also be published from GitHub with feather-apps
 *Publish Beta* (`stage` → `validate` → `publish` with **publish_approved ✓**).
@@ -28,6 +29,8 @@ For Kyro apps that path needs a `KYRO_PUBLISH_TOKEN` secret in feather-apps.
 - Actions: every workflow has a `publish_approved` checkbox (default off). Off =
   build/validate only.
 - Only tick the box / pass `--approved` for a build that is approved for distribution.
+- InfraForge is not published merely because an IPA was built; each release
+  requires explicit owner approval before publishing.
 
 The iPhone Labs channel requires the distinct `com.cubbiestream.kyro.labs`
 bundle, `kyrolabs` URL scheme and Labs-only storage. Publish from the Public

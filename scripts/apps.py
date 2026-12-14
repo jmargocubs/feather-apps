@@ -190,6 +190,27 @@ APPS = {
         "tint_color": "#EA580C",
         "update_tvos_source": False,
     },
+    "infraforge": {
+        "bundle": "app.infraforge",
+        "min_os": "26.0",
+        "display_name": "InfraForge",
+        "platform": "ios",
+        "release_repo": "jmargocubs/feather-apps",
+        "tag_template": "infraforge-v{version}-b{build}",
+        "asset_template": "InfraForge-v{version}-b{build}-unsigned.ipa",
+        "source_repo": "jmargocubs/infraforge",
+        "version_aligned": False,
+        "source_name": "InfraForge",
+        "subtitle": "Read-only homelab infrastructure monitoring",
+        "localized_description": (
+            "InfraForge is a native iPhone and iPad dashboard for monitoring "
+            "homelab hosts, storage, networking, containers and services. "
+            "This unsigned beta requires your own signing setup before install."
+        ),
+        "icon_url": "https://jmargocubs.github.io/feather-apps/assets/infraforge/icon.png",
+        "tint_color": "#22C55E",
+        "update_tvos_source": False,
+    },
 }
 
 # Retired listings (audit 2026-11-27, approved by Jon). Removed from the catalog
