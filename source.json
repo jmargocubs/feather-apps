@@ -941,15 +941,23 @@
       "size": 30684684
     },
     {
-      "name": "InfraForge \u2014 Build 46",
+      "name": "InfraForge \u2014 Build 47",
       "bundleIdentifier": "app.infraforge",
       "developerName": "jmargocubs",
       "subtitle": "Read-only homelab infrastructure monitoring",
       "localizedDescription": "InfraForge is a native iPhone and iPad dashboard for monitoring homelab hosts, storage, networking, containers and services. This unsigned beta requires your own signing setup before install.",
       "iconURL": "https://jmargocubs.github.io/feather-apps/assets/infraforge/icon.png",
       "tintColor": "#22C55E",
-      "size": 10582443,
+      "size": 10553074,
       "versions": [
+        {
+          "version": "0.2.0",
+          "buildVersion": "47",
+          "date": "2026-12-17",
+          "downloadURL": "https://github.com/jmargocubs/feather-apps/releases/download/infraforge-v0.2.0-b47/InfraForge-v0.2.0-b47-unsigned.ipa",
+          "size": 10553074,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.2.0",
           "buildVersion": "46",
