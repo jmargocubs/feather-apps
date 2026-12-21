@@ -28,6 +28,7 @@ ACTIVE = {
     "app.flippy.reader": "Zepzi",
     "com.sunnymeadow.app.beta": "Sunny Meadow",
     "app.infraforge": "InfraForge",
+    "com.rechord.ios": "ReChord",
 }
 # Optional listings may be absent until their first verified publish/sync.
 OPTIONAL_CATALOG = {
@@ -36,6 +37,7 @@ OPTIONAL_CATALOG = {
     "com.cubbiestream.kyro.tvos.rooms",
     "com.cubbiestream.kyro.tvos.marquee",
     "app.infraforge",
+    "com.rechord.ios",
 }
 
 
@@ -53,6 +55,7 @@ class ActiveCatalogTests(unittest.TestCase):
                 "zepzi",
                 "sunnymeadow",
                 "infraforge",
+                "rechord",
             },
         )
         self.assertEqual(set(ACTIVE_BUNDLES), set(ACTIVE))

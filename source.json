@@ -1023,6 +1023,26 @@
           "minOSVersion": "26.0"
         }
       ]
+    },
+    {
+      "name": "ReChord \u2014 Build 1",
+      "bundleIdentifier": "com.rechord.ios",
+      "developerName": "Chips07 and ReChord contributors",
+      "subtitle": "ReChord 1.21.4 \u00b7 iOS preview",
+      "localizedDescription": "ReChord by Chips07 and contributors, based on BitChord. Unsigned iOS preview, repacked for signer compatibility without changing the app. GPL-3.0, no warranty. Source, license and credits: https://github.com/Chips07/ReChord/tree/5c8f00ca58f751ba8adc86b7e1f6de86b5eae5c0",
+      "iconURL": "https://jmargocubs.github.io/feather-apps/assets/rechord/icon.png",
+      "tintColor": "#47568C",
+      "size": 20692585,
+      "versions": [
+        {
+          "version": "0.1",
+          "buildVersion": "1",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/jmargocubs/feather-apps/releases/download/rechord-1.21.4-ios-v0.1-b1/ReChord-1.21.4-compatible.ipa",
+          "size": 20692585,
+          "minOSVersion": "17.2"
+        }
+      ]
     }
   ]
 }

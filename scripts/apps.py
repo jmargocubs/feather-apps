@@ -190,6 +190,28 @@ APPS = {
         "tint_color": "#EA580C",
         "update_tvos_source": False,
     },
+    "rechord": {
+        "bundle": "com.rechord.ios",
+        "min_os": "17.2",
+        "display_name": "ReChord",
+        "platform": "ios",
+        "release_repo": "jmargocubs/feather-apps",
+        "tag_template": "rechord-1.21.4-ios-v{version}-b{build}",
+        "asset_template": "ReChord-1.21.4-compatible.ipa",
+        "source_repo": "Chips07/ReChord",
+        "version_aligned": False,
+        "source_name": "ReChord",
+        "developer_name": "Chips07 and ReChord contributors",
+        "subtitle": "ReChord 1.21.4 · iOS preview",
+        "localized_description": (
+            "ReChord by Chips07 and contributors, based on BitChord. Unsigned iOS preview, "
+            "repacked for signer compatibility without changing the app. GPL-3.0, no warranty. "
+            "Source, license and credits: https://github.com/Chips07/ReChord/tree/5c8f00ca58f751ba8adc86b7e1f6de86b5eae5c0"
+        ),
+        "icon_url": "https://jmargocubs.github.io/feather-apps/assets/rechord/icon.png",
+        "tint_color": "#47568C",
+        "update_tvos_source": False,
+    },
     "infraforge": {
         "bundle": "app.infraforge",
         "min_os": "26.0",

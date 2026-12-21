@@ -50,7 +50,7 @@ def ensure_app(data: dict, app_id: str, build: str) -> dict:
     entry = {
         "name": catalog_listing_name(app_id, build),
         "bundleIdentifier": bundle_id,
-        "developerName": "jmargocubs",
+        "developerName": meta.get("developer_name", "jmargocubs"),
         "subtitle": meta["subtitle"],
         "localizedDescription": meta["localized_description"],
         "iconURL": meta["icon_url"],
