@@ -235,6 +235,30 @@ APPS = {
         "tint_color": "#8D70E7",
         "update_tvos_source": False,
     },
+    "bitchord-podcasts": {
+        "bundle": "com.jmargocubs.bitchordpodcasts",
+        "min_os": "17.0",
+        "display_name": "BitChord Podcasts",
+        "platform": "ios",
+        "release_repo": "jmargocubs/feather-apps",
+        "tag_template": "bitchord-podcasts-v{version}-b{build}",
+        "asset_template": "BitChord-Podcasts-v{version}-b{build}-unsigned.ipa",
+        "source_repo": "jmargocubs/bitchord-ios-podcasts",
+        "version_aligned": False,
+        "source_name": "BitChord Podcasts",
+        "developer_name": "maanya145 and BitChord contributors; podcast fork by jmargocubs",
+        "subtitle": "BitChord for iOS with native podcasts",
+        "localized_description": (
+            "Fork of BitChord for iOS (maanya145/BitChord-iOS, a port of BitChord for Android by "
+            "Kushagra Singh) with native podcast search, subscriptions, RSS episodes, resume, speed "
+            "and skip controls. Music streaming, quality, cache and UI are unchanged. Separate "
+            "bundle ID so the original BitChord stays installed. GPL-3.0, no warranty. Source, "
+            "credits and build instructions: https://github.com/jmargocubs/bitchord-ios-podcasts"
+        ),
+        "icon_url": "https://jmargocubs.github.io/feather-apps/assets/bitchord-podcasts/icon.png",
+        "tint_color": "#FA2D48",
+        "update_tvos_source": False,
+    },
     "infraforge": {
         "bundle": "app.infraforge",
         "min_os": "26.0",

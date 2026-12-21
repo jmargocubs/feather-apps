@@ -1063,6 +1063,26 @@
           "minOSVersion": "16.0"
         }
       ]
+    },
+    {
+      "name": "BitChord Podcasts \u2014 Build 1",
+      "bundleIdentifier": "com.jmargocubs.bitchordpodcasts",
+      "developerName": "maanya145 and BitChord contributors; podcast fork by jmargocubs",
+      "subtitle": "BitChord for iOS with native podcasts",
+      "localizedDescription": "Fork of BitChord for iOS (maanya145/BitChord-iOS, a port of BitChord for Android by Kushagra Singh) with native podcast search, subscriptions, RSS episodes, resume, speed and skip controls. Music streaming, quality, cache and UI are unchanged. Separate bundle ID so the original BitChord stays installed. GPL-3.0, no warranty. Source, credits and build instructions: https://github.com/jmargocubs/bitchord-ios-podcasts",
+      "iconURL": "https://jmargocubs.github.io/feather-apps/assets/bitchord-podcasts/icon.png",
+      "tintColor": "#FA2D48",
+      "size": 58813345,
+      "versions": [
+        {
+          "version": "1.4",
+          "buildVersion": "1",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/jmargocubs/feather-apps/releases/download/bitchord-podcasts-v1.4-b1/BitChord-Podcasts-v1.4-b1-unsigned.ipa",
+          "size": 58813345,
+          "minOSVersion": "17.0"
+        }
+      ]
     }
   ]
 }

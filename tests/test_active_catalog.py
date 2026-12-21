@@ -30,6 +30,7 @@ ACTIVE = {
     "app.infraforge": "InfraForge",
     "app.auris.Auris": "Auris",
     "com.rechord.ios": "ReChord",
+    "com.jmargocubs.bitchordpodcasts": "BitChord Podcasts",
 }
 # Optional listings may be absent until their first verified publish/sync.
 OPTIONAL_CATALOG = {
@@ -40,6 +41,7 @@ OPTIONAL_CATALOG = {
     "app.infraforge",
     "app.auris.Auris",
     "com.rechord.ios",
+    "com.jmargocubs.bitchordpodcasts",
 }
 
 
@@ -59,6 +61,7 @@ class ActiveCatalogTests(unittest.TestCase):
                 "infraforge",
                 "auris",
                 "rechord",
+                "bitchord-podcasts",
             },
         )
         self.assertEqual(set(ACTIVE_BUNDLES), set(ACTIVE))
