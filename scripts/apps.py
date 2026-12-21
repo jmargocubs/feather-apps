@@ -212,6 +212,29 @@ APPS = {
         "tint_color": "#47568C",
         "update_tvos_source": False,
     },
+    "auris": {
+        "bundle": "app.auris.Auris",
+        "min_os": "16.0",
+        "display_name": "Auris",
+        "platform": "ios",
+        "release_repo": "jmargocubs/feather-apps",
+        "tag_template": "auris-v{version}-b{build}",
+        "asset_template": "Auris-v{version}-b{build}-unsigned.ipa",
+        "source_repo": "OreoMuncher45/Auris-iOS",
+        "version_aligned": False,
+        "source_name": "Auris",
+        "developer_name": "OreoMuncher45 and Auris contributors",
+        "subtitle": "Music and podcasts for iPhone",
+        "localized_description": (
+            "Independent unsigned build of Auris with podcast search and RSS playback. "
+            "Uses system fonts; Chromecast is not included. Based on Auris and BitChord. "
+            "GPL-3.0, no warranty. Modified source, credits and build instructions: "
+            "https://github.com/jmargocubs/feather-apps/releases/tag/auris-v1.9.4-b35"
+        ),
+        "icon_url": "https://jmargocubs.github.io/feather-apps/assets/auris/icon.png",
+        "tint_color": "#8D70E7",
+        "update_tvos_source": False,
+    },
     "infraforge": {
         "bundle": "app.infraforge",
         "min_os": "26.0",

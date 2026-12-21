@@ -28,6 +28,7 @@ ACTIVE = {
     "app.flippy.reader": "Zepzi",
     "com.sunnymeadow.app.beta": "Sunny Meadow",
     "app.infraforge": "InfraForge",
+    "app.auris.Auris": "Auris",
     "com.rechord.ios": "ReChord",
 }
 # Optional listings may be absent until their first verified publish/sync.
@@ -37,6 +38,7 @@ OPTIONAL_CATALOG = {
     "com.cubbiestream.kyro.tvos.rooms",
     "com.cubbiestream.kyro.tvos.marquee",
     "app.infraforge",
+    "app.auris.Auris",
     "com.rechord.ios",
 }
 
@@ -55,6 +57,7 @@ class ActiveCatalogTests(unittest.TestCase):
                 "zepzi",
                 "sunnymeadow",
                 "infraforge",
+                "auris",
                 "rechord",
             },
         )

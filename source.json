@@ -1043,6 +1043,26 @@
           "minOSVersion": "17.2"
         }
       ]
+    },
+    {
+      "name": "Auris \u2014 Build 35",
+      "bundleIdentifier": "app.auris.Auris",
+      "developerName": "OreoMuncher45 and Auris contributors",
+      "subtitle": "Music and podcasts for iPhone",
+      "localizedDescription": "Independent unsigned build of Auris with podcast search and RSS playback. Uses system fonts; Chromecast is not included. Based on Auris and BitChord. GPL-3.0, no warranty. Modified source, credits and build instructions: https://github.com/jmargocubs/feather-apps/releases/tag/auris-v1.9.4-b35",
+      "iconURL": "https://jmargocubs.github.io/feather-apps/assets/auris/icon.png",
+      "tintColor": "#8D70E7",
+      "size": 75449162,
+      "versions": [
+        {
+          "version": "1.9.4",
+          "buildVersion": "35",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/jmargocubs/feather-apps/releases/download/auris-v1.9.4-b35/Auris-v1.9.4-b35-unsigned.ipa",
+          "size": 75449162,
+          "minOSVersion": "16.0"
+        }
+      ]
     }
   ]
 }
