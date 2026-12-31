@@ -1135,6 +1135,26 @@
           "minOSVersion": "18.0"
         }
       ]
+    },
+    {
+      "name": "HayReel TV \u2014 Build 1",
+      "bundleIdentifier": "com.cubbiestream.hayreel.tvos",
+      "developerName": "jmargocubs",
+      "subtitle": "HayReel for Apple TV: Live TV, guide and Sports",
+      "localizedDescription": "HayReel for Apple TV: self-hosted libraries, Live TV guide and Sports. This unsigned build requires your own signing setup before installing.",
+      "iconURL": "https://jmargocubs.github.io/feather-apps/assets/kyrox/icon.png",
+      "tintColor": "#D97706",
+      "size": 16291507,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/jmargocubs/feather-apps/releases/download/hayreel-tvos-v0.1.0-b1/HayReel-tvOS-v0.1.0-b1-unsigned.ipa",
+          "size": 16291507,
+          "minOSVersion": "26.0"
+        }
+      ]
     }
   ]
 }
