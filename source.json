@@ -1117,15 +1117,23 @@
       ]
     },
     {
-      "name": "HayReel \u2014 Build 22",
+      "name": "HayReel \u2014 Build 23",
       "bundleIdentifier": "com.cubbiestream.hayreel",
       "developerName": "jmargocubs",
       "subtitle": "HayReel for iPhone: movies, shows, Live TV and Sports",
       "localizedDescription": "HayReel is an independent media client for self-hosted libraries, Live TV and Sports. This unsigned build requires your own signing setup before installing.",
       "iconURL": "https://jmargocubs.github.io/feather-apps/assets/kyrox/icon.png",
       "tintColor": "#D97706",
-      "size": 24000996,
+      "size": 21997905,
       "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "23",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/jmargocubs/feather-apps/releases/download/hayreel-ios-v0.1.0-b23/HayReel-iOS-v0.1.0-b23-unsigned.ipa",
+          "size": 21997905,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.1.0",
           "buildVersion": "22",
