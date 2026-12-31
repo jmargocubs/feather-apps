@@ -31,6 +31,8 @@ ACTIVE = {
     "app.auris.Auris": "Auris",
     "com.rechord.ios": "ReChord",
     "com.jmargocubs.bitchordpodcasts": "BitChord Podcasts",
+    "com.cubbiestream.hayreel": "HayReel",
+    "com.cubbiestream.hayreel.tvos": "HayReel TV",
 }
 # Optional listings may be absent until their first verified publish/sync.
 OPTIONAL_CATALOG = {
@@ -42,6 +44,8 @@ OPTIONAL_CATALOG = {
     "app.auris.Auris",
     "com.rechord.ios",
     "com.jmargocubs.bitchordpodcasts",
+    "com.cubbiestream.hayreel",
+    "com.cubbiestream.hayreel.tvos",
 }
 
 
@@ -62,6 +66,8 @@ class ActiveCatalogTests(unittest.TestCase):
                 "auris",
                 "rechord",
                 "bitchord-podcasts",
+                "hayreel",
+                "hayreel-tvos",
             },
         )
         self.assertEqual(set(ACTIVE_BUNDLES), set(ACTIVE))

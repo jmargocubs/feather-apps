@@ -280,6 +280,48 @@ APPS = {
         "tint_color": "#22C55E",
         "update_tvos_source": False,
     },
+    "hayreel": {
+        "bundle": "com.cubbiestream.hayreel",
+        "min_os": "18.0",
+        "display_name": "HayReel",
+        "platform": "ios",
+        "release_repo": "jmargocubs/feather-apps",
+        "tag_template": "hayreel-ios-v{version}-b{build}",
+        "asset_template": "HayReel-iOS-v{version}-b{build}-unsigned.ipa",
+        "source_repo": "jmargocubs/CubbieStream",
+        "version_aligned": False,
+        "source_name": "HayReel",
+        "subtitle": "HayReel for iPhone: movies, shows, Live TV and Sports",
+        "localized_description": (
+            "HayReel is an independent media client for self-hosted libraries, "
+            "Live TV and Sports. This unsigned build requires your own signing "
+            "setup before installing."
+        ),
+        "icon_url": "https://jmargocubs.github.io/feather-apps/assets/kyrox/icon.png",
+        "tint_color": "#D97706",
+        "update_tvos_source": False,
+    },
+    "hayreel-tvos": {
+        "bundle": "com.cubbiestream.hayreel.tvos",
+        "min_os": "26.0",
+        "display_name": "HayReel",
+        "platform": "tvos",
+        "release_repo": "jmargocubs/feather-apps",
+        "tag_template": "hayreel-tvos-v{version}-b{build}",
+        "asset_template": "HayReel-tvOS-v{version}-b{build}-unsigned.ipa",
+        "source_repo": "jmargocubs/CubbieStream",
+        "version_aligned": False,
+        "source_name": "HayReel TV",
+        "subtitle": "HayReel for Apple TV: Live TV, guide and Sports",
+        "localized_description": (
+            "HayReel for Apple TV: self-hosted libraries, Live TV guide and "
+            "Sports. This unsigned build requires your own signing setup "
+            "before installing."
+        ),
+        "icon_url": "https://jmargocubs.github.io/feather-apps/assets/kyrox/icon.png",
+        "tint_color": "#D97706",
+        "update_tvos_source": True,
+    },
 }
 
 # Retired listings (audit 2026-11-27, approved by Jon). Removed from the catalog
